@@ -1,0 +1,20 @@
+# Temoa v4 config: Indonesia 4-island toy model (perfect foresight, 2026 + 2030)
+# Run from this folder:  temoa run config.toml --silent
+scenario      = "indonesia_4island"
+scenario_mode = "perfect_foresight"
+
+input_database  = "indonesia_4island.sqlite"
+output_database = "indonesia_4island.sqlite"   # results are written into the same file
+
+time_sequencing = "seasonal_timeslices"
+days_per_period = 365
+
+solver = "appsi_highs"       # open source; use "gurobi" if licensed
+save_excel  = true
+save_duals  = false
+save_lp_file = false
+price_check = true
+source_trace = true
+check_units = false
+neos = false
+graphviz_output = false

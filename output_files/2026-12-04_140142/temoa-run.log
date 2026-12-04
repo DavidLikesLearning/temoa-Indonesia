@@ -1,0 +1,33 @@
+2026-12-04 14:01:42 | temoa.cli | INFO | Logging initialized. Log file at: output_files/2026-12-04_140142/temoa-run.log
+2026-12-04 14:01:42 | temoa.core.config | INFO | Using solver: appsi_highs (available via Pyomo (Python package))
+2026-12-04 14:01:42 | temoa.core.config | INFO | Scenario Name:  indonesia_4island
+2026-12-04 14:01:42 | temoa.core.config | INFO | Data source:  indonesia_4island.sqlite
+2026-12-04 14:01:42 | temoa.core.config | INFO | Data target:  indonesia_4island.sqlite
+2026-12-04 14:01:42 | temoa.core.config | INFO | Mode:  PERFECT_FORESIGHT
+2026-12-04 14:01:44 | temoa.cli | INFO | Full run mode selected. Calling start().
+2026-12-04 14:01:44 | temoa._internal.temoa_sequencer | INFO | Executing scenario in mode: TemoaMode.PERFECT_FORESIGHT
+2026-12-04 14:01:44 | temoa.data_io.hybrid_loader | INFO | Loading data dictionary
+2026-12-04 14:01:44 | temoa.model_checking.commodity_network_manager | INFO | Starting network analysis for region SUMATRA
+2026-12-04 14:01:44 | temoa.model_checking.commodity_network_manager | INFO | Starting network analysis for region SULAWESI
+2026-12-04 14:01:44 | temoa.model_checking.commodity_network_manager | INFO | Starting network analysis for region KALIMANTAN
+2026-12-04 14:01:44 | temoa.model_checking.commodity_network_manager | INFO | Starting network analysis for region JAVA
+2026-12-04 14:01:44 | temoa.model_checking.commodity_graph | INFO | Skipping network graph generation because 'plot_commodity_network' is false.
+2026-12-04 14:01:44 | temoa.model_checking.commodity_graph | INFO | Skipping network graph generation because 'plot_commodity_network' is false.
+2026-12-04 14:01:44 | temoa.model_checking.commodity_graph | INFO | Skipping network graph generation because 'plot_commodity_network' is false.
+2026-12-04 14:01:44 | temoa.model_checking.commodity_graph | INFO | Skipping network graph generation because 'plot_commodity_network' is false.
+2026-12-04 14:01:44 | temoa.model_checking.commodity_graph | INFO | Skipping network graph generation because 'plot_commodity_network' is false.
+2026-12-04 14:01:44 | temoa.model_checking.commodity_graph | INFO | Skipping network graph generation because 'plot_commodity_network' is false.
+2026-12-04 14:01:44 | temoa.model_checking.commodity_graph | INFO | Skipping network graph generation because 'plot_commodity_network' is false.
+2026-12-04 14:01:44 | temoa.model_checking.commodity_graph | INFO | Skipping network graph generation because 'plot_commodity_network' is false.
+2026-12-04 14:01:44 | temoa._internal.run_actions | INFO | Started: Creating model instance
+2026-12-04 14:01:44 | temoa.components.time | INFO | Running a seasonal time slice database. This behaviour can be changed using the time_sequencing parameter in the config file. 
+2026-12-04 14:01:44 | temoa._internal.run_actions | INFO | Finished: Creating model instance (Time taken: 0.08s)
+2026-12-04 14:01:44 | temoa._internal.run_actions | INFO | Model built... Variables: 10248, Constraints: 6760
+2026-12-04 14:01:44 | temoa.model_checking.pricing_check | INFO | Started price checking model: unknown
+2026-12-04 14:01:44 | temoa.model_checking.pricing_check | INFO | Finished Price Checking Build Action
+2026-12-04 14:01:44 | temoa._internal.run_actions | INFO | Started: Solving model unknown
+2026-12-04 14:01:45 | temoa._internal.run_actions | INFO | Finished: Solving model unknown (Time taken: 0.33s)
+2026-12-04 14:01:45 | temoa._internal.run_actions | INFO | Solver termination condition: optimal (optimal: True)
+2026-12-04 14:01:45 | temoa._internal.run_actions | INFO | Started: Processing results
+2026-12-04 14:01:45 | temoa._internal.run_actions | INFO | Finished: Processing results (Time taken: 0.14s)
+2026-12-04 14:01:45 | temoa._internal.run_actions | INFO | Total Cost value: 125718964422.41

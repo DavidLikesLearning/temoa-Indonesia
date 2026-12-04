@@ -1,0 +1,19 @@
+tech,vintage,us_tech,capex_usd_per_mw,fom_usd_per_mw_yr,vom_usd_per_mwh,efficiency,lifetime_yr,loan_rate,cf_mean
+COAL_EXIST,2020,conventional_steam_coal_2,,77316.8,2.06314,0.285022,100,,
+GAS_CC_EXIST,2020,natural_gas_fired_combined_cycle_1,,12813.4,3.95774,0.437998,100,,
+GAS_CC_NEW,2026,naturalgas_hframe_cc_moderate_0,1.47715e+06,31199.7,1.99836,0.558206,30,0.075,
+GAS_CC_NEW,2030,naturalgas_hframe_cc_moderate_0,2.20239e+06,30098.4,1.94675,0.558206,30,0.075,
+GAS_CT_NEW,2026,naturalgas_fframe_ct_moderate_0,1.10562e+06,24644.6,6.7538,0.351137,30,0.075,
+GAS_CT_NEW,2030,naturalgas_fframe_ct_moderate_0,1.53909e+06,24154.9,6.7538,0.351137,30,0.075,
+SOLAR_LOW,2026,"utilitypv_class1% (low CF tercile, n=131)",1.46346e+06,21217.8,0,1,30,0.075,0.244589
+SOLAR_LOW,2030,"utilitypv_class1% (low CF tercile, n=131)",1.31332e+06,19379.7,0,1,30,0.075,0.244589
+SOLAR_MID,2026,"utilitypv_class1% (mid CF tercile, n=130)",1.40955e+06,21217.8,0,1,30,0.075,0.25724
+SOLAR_MID,2030,"utilitypv_class1% (mid CF tercile, n=130)",1.26041e+06,19379.7,0,1,30,0.075,0.25724
+SOLAR_HIGH,2026,"utilitypv_class1% (high CF tercile, n=131)",1.51753e+06,21217.8,0,1,30,0.075,0.286278
+SOLAR_HIGH,2030,"utilitypv_class1% (high CF tercile, n=131)",1.36372e+06,19379.7,0,1,30,0.075,0.286278
+WIND_LOW,2026,"landbasedwind_class3% (low CF tercile, n=162)",1.94261e+06,30045.7,0,1,30,0.075,0.318423
+WIND_LOW,2030,"landbasedwind_class3% (low CF tercile, n=162)",1.84963e+06,28699.5,0,1,30,0.075,0.318423
+WIND_MID,2026,"landbasedwind_class3% (mid CF tercile, n=162)",1.76537e+06,30045.7,0,1,30,0.075,0.427129
+WIND_MID,2030,"landbasedwind_class3% (mid CF tercile, n=162)",1.6769e+06,28699.5,0,1,30,0.075,0.427129
+WIND_HIGH,2026,"landbasedwind_class3% (high CF tercile, n=162)",1.74263e+06,30045.7,0,1,30,0.075,0.489588
+WIND_HIGH,2030,"landbasedwind_class3% (high CF tercile, n=162)",1.65424e+06,28699.5,0,1,30,0.075,0.489588

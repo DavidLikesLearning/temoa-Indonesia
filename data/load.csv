@@ -1,0 +1,9 @@
+region,period,annual_mwh,amplitude,peak_hour,notes
+JAVA,2026,237000000,0.20,19,"Java-Madura-Bali grid. 71.8% of PLN 2022 sales (194.4/270.8 TWh) x 2023 total 285.2 TWh grown 5%/yr to 2026. APPROXIMATE"
+JAVA,2030,288000000,0.20,19,"2026 value x 1.05^4. APPROXIMATE"
+SUMATRA,2026,52000000,0.20,19,"~76% of PLN 2022 Sumatra+Kalimantan sales (56.05 TWh), scaled to 2026. APPROXIMATE"
+SUMATRA,2030,63200000,0.20,19,"2026 value x 1.05^4. APPROXIMATE"
+KALIMANTAN,2026,16000000,0.20,19,"~24% of PLN 2022 Sumatra+Kalimantan sales, scaled to 2026. APPROXIMATE"
+KALIMANTAN,2030,19400000,0.20,19,"2026 value x 1.05^4. APPROXIMATE"
+SULAWESI,2026,15000000,0.20,19,"~60% of PLN 2022 Sulawesi/Maluku/Papua/Nusa Tenggara sales (20.34 TWh), scaled to 2026. Excludes captive (off-grid) nickel-smelter load. APPROXIMATE"
+SULAWESI,2030,18200000,0.20,19,"2026 value x 1.05^4. APPROXIMATE"

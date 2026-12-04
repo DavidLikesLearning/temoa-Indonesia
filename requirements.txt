@@ -1,0 +1,12 @@
+# Versions this model was built and tested with (Python 3.13.5, macOS arm64, 2026-12-04)
+temoa @ git+https://github.com/TemoaProject/temoa.git@v4.1.0
+pyomo==6.9.5        # keep < 6.10: 6.10.0 has a slow model-build regression
+highspy==1.14.0     # HiGHS solver (open source), used by config.toml
+pandas==3.0.2
+numpy==2.4.4
+openpyxl==3.1.5     # Temoa's Excel output
+matplotlib==3.10.8
+geopandas==1.1.3
+shapely==2.1.2
+pyogrio==0.12.1
+pyproj==3.7.2
